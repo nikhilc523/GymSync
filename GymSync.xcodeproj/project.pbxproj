@@ -1,0 +1,427 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		08853C3B8852C9E9E78296C5 /* GlowButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 898C7A54D14DC2EBEA9762D8 /* GlowButton.swift */; };
+		0AAB59332BA3A464B75B37E3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4377CC3BA69A74F78BF787A /* ContentView.swift */; };
+		30127A461C0AE7A9B4F5855D /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B3D58B55D206894A07D50E0 /* Theme.swift */; };
+		3A087FBCD65EAE2E5D49925E /* DotGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 245A9997E589FA88390D0834 /* DotGrid.swift */; };
+		3E5B5038E4CBE6C4914491CF /* ScreenHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F3B24DD981A1ABE57F971B5 /* ScreenHeader.swift */; };
+		45071A905B5555FDC6335EC8 /* Machine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8ED1ADED9E56296752B7112 /* Machine.swift */; };
+		49959B820CB15649F32638BC /* SphereView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C66DE7E24888A9B2613DEDDE /* SphereView.swift */; };
+		4C0BD001C70D93C794D1DB65 /* SlavCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67DB40BB4A7B5D7D293AD8B9 /* SlavCard.swift */; };
+		57A1C70A9E48FD19DAF0AE10 /* GymSyncApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D300AF3D54A274E17051D6B /* GymSyncApp.swift */; };
+		5BAC52AD18E1426C33706018 /* DotMatrixText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DEF00780EEEE0382ADFFA49 /* DotMatrixText.swift */; };
+		60C8AF6192D2987C0C0F56D7 /* CircularDial.swift in Sources */ = {isa = PBXBuildFile; fileRef = 593D8D4E92AF0AA180553570 /* CircularDial.swift */; };
+		62C0331E24C83C3C8B57BDBA /* ProgressRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A9C1E8CB31F23EB727333B0 /* ProgressRing.swift */; };
+		64ABA61EB265BD402922B09A /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2068546B447CEFCD737DD00F /* Session.swift */; };
+		73B67EB9AAAE944D074E1435 /* RestTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEF5278127B661C9687DF130 /* RestTimer.swift */; };
+		7F9948FD6D0E0FBD2C7231DE /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E58C48972B790BCDF9EFC466 /* HomeView.swift */; };
+		8B8B8AD0F6E6DED12B6DAE78 /* BlurOrb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68270E30C3314C65E7E2576B /* BlurOrb.swift */; };
+		8FA8DAC4BD9092BE097F4503 /* QueueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E53E5F026C477D1C129AB9 /* QueueView.swift */; };
+		A9F04BA8AC723BC7BD85AC62 /* ModeSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C40FBD368E054CC7AE90CC3 /* ModeSelectionView.swift */; };
+		C665696343F9D3096D814961 /* SessionSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FA693A1E06C26E5BEC0D014 /* SessionSummaryView.swift */; };
+		C80A1D7FD095D04965DC518D /* PairingAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0C424E4F365527EF11C6B05 /* PairingAnimationView.swift */; };
+		D28605A7DB63E08B9ED53B95 /* BottomBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CA6F899502C650750F3669B /* BottomBar.swift */; };
+		E2F08622373C926209497733 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E800778DDFBEA51D874581C3 /* AppState.swift */; };
+		EB2F2D63700BCEBAA072B76C /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55AA2DBD6AB55A539627634F /* ProfileView.swift */; };
+		F18D16F08F5BD21478EB33EE /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C2AA4BBEE5BA58355DC8FE /* User.swift */; };
+		F44C110557C4930C9D500A9B /* ShareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21DC525750D245A2BA2516BE /* ShareView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2068546B447CEFCD737DD00F /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		21DC525750D245A2BA2516BE /* ShareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareView.swift; sourceTree = "<group>"; };
+		24342D56A9F1CF0B9DC34CC9 /* GymSync.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GymSync.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		245A9997E589FA88390D0834 /* DotGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DotGrid.swift; sourceTree = "<group>"; };
+		37E53E5F026C477D1C129AB9 /* QueueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueueView.swift; sourceTree = "<group>"; };
+		3B3D58B55D206894A07D50E0 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		3CA6F899502C650750F3669B /* BottomBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomBar.swift; sourceTree = "<group>"; };
+		4F3B24DD981A1ABE57F971B5 /* ScreenHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenHeader.swift; sourceTree = "<group>"; };
+		55AA2DBD6AB55A539627634F /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		593D8D4E92AF0AA180553570 /* CircularDial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularDial.swift; sourceTree = "<group>"; };
+		5A9C1E8CB31F23EB727333B0 /* ProgressRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRing.swift; sourceTree = "<group>"; };
+		67DB40BB4A7B5D7D293AD8B9 /* SlavCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlavCard.swift; sourceTree = "<group>"; };
+		68270E30C3314C65E7E2576B /* BlurOrb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlurOrb.swift; sourceTree = "<group>"; };
+		7C40FBD368E054CC7AE90CC3 /* ModeSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeSelectionView.swift; sourceTree = "<group>"; };
+		898C7A54D14DC2EBEA9762D8 /* GlowButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlowButton.swift; sourceTree = "<group>"; };
+		8D300AF3D54A274E17051D6B /* GymSyncApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GymSyncApp.swift; sourceTree = "<group>"; };
+		8DEF00780EEEE0382ADFFA49 /* DotMatrixText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DotMatrixText.swift; sourceTree = "<group>"; };
+		8FA693A1E06C26E5BEC0D014 /* SessionSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionSummaryView.swift; sourceTree = "<group>"; };
+		A4377CC3BA69A74F78BF787A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AEF5278127B661C9687DF130 /* RestTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestTimer.swift; sourceTree = "<group>"; };
+		B0C424E4F365527EF11C6B05 /* PairingAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingAnimationView.swift; sourceTree = "<group>"; };
+		C1C2AA4BBEE5BA58355DC8FE /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		C66DE7E24888A9B2613DEDDE /* SphereView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SphereView.swift; sourceTree = "<group>"; };
+		E58C48972B790BCDF9EFC466 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		E800778DDFBEA51D874581C3 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		F8ED1ADED9E56296752B7112 /* Machine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Machine.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0EAAF65D962EBD34F5465256 /* GymSync */ = {
+			isa = PBXGroup;
+			children = (
+				A4377CC3BA69A74F78BF787A /* ContentView.swift */,
+				8D300AF3D54A274E17051D6B /* GymSyncApp.swift */,
+				581CEDC7A1D8CCB314047132 /* App */,
+				6A1BD5E0156B6402532896AE /* Components */,
+				62A536DF73BE3F92AED0057D /* Models */,
+				351466B5F65234916AAB1461 /* Utilities */,
+				E6DFF4D1E32203676996AE7E /* Views */,
+			);
+			path = GymSync;
+			sourceTree = "<group>";
+		};
+		1D1925E9276566B25032A687 = {
+			isa = PBXGroup;
+			children = (
+				0EAAF65D962EBD34F5465256 /* GymSync */,
+				47E96FEC28AA44F7619EB2D9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		351466B5F65234916AAB1461 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				3B3D58B55D206894A07D50E0 /* Theme.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		47E96FEC28AA44F7619EB2D9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				24342D56A9F1CF0B9DC34CC9 /* GymSync.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		581CEDC7A1D8CCB314047132 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E800778DDFBEA51D874581C3 /* AppState.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		62A536DF73BE3F92AED0057D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F8ED1ADED9E56296752B7112 /* Machine.swift */,
+				2068546B447CEFCD737DD00F /* Session.swift */,
+				C1C2AA4BBEE5BA58355DC8FE /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6A1BD5E0156B6402532896AE /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				68270E30C3314C65E7E2576B /* BlurOrb.swift */,
+				3CA6F899502C650750F3669B /* BottomBar.swift */,
+				593D8D4E92AF0AA180553570 /* CircularDial.swift */,
+				245A9997E589FA88390D0834 /* DotGrid.swift */,
+				8DEF00780EEEE0382ADFFA49 /* DotMatrixText.swift */,
+				898C7A54D14DC2EBEA9762D8 /* GlowButton.swift */,
+				5A9C1E8CB31F23EB727333B0 /* ProgressRing.swift */,
+				AEF5278127B661C9687DF130 /* RestTimer.swift */,
+				4F3B24DD981A1ABE57F971B5 /* ScreenHeader.swift */,
+				67DB40BB4A7B5D7D293AD8B9 /* SlavCard.swift */,
+				C66DE7E24888A9B2613DEDDE /* SphereView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		E6DFF4D1E32203676996AE7E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E58C48972B790BCDF9EFC466 /* HomeView.swift */,
+				7C40FBD368E054CC7AE90CC3 /* ModeSelectionView.swift */,
+				B0C424E4F365527EF11C6B05 /* PairingAnimationView.swift */,
+				55AA2DBD6AB55A539627634F /* ProfileView.swift */,
+				37E53E5F026C477D1C129AB9 /* QueueView.swift */,
+				8FA693A1E06C26E5BEC0D014 /* SessionSummaryView.swift */,
+				21DC525750D245A2BA2516BE /* ShareView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		78E2BF746D7AA34C117790C8 /* GymSync */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E21C73CBAD01F73F98763AB2 /* Build configuration list for PBXNativeTarget "GymSync" */;
+			buildPhases = (
+				83FCE863A499C69F74822379 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GymSync;
+			packageProductDependencies = (
+			);
+			productName = GymSync;
+			productReference = 24342D56A9F1CF0B9DC34CC9 /* GymSync.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		50154B9767A5C06CA4385D31 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					78E2BF746D7AA34C117790C8 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = FF3841A9167016DE07EFA785 /* Build configuration list for PBXProject "GymSync" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1D1925E9276566B25032A687;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				78E2BF746D7AA34C117790C8 /* GymSync */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		83FCE863A499C69F74822379 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E2F08622373C926209497733 /* AppState.swift in Sources */,
+				8B8B8AD0F6E6DED12B6DAE78 /* BlurOrb.swift in Sources */,
+				D28605A7DB63E08B9ED53B95 /* BottomBar.swift in Sources */,
+				60C8AF6192D2987C0C0F56D7 /* CircularDial.swift in Sources */,
+				0AAB59332BA3A464B75B37E3 /* ContentView.swift in Sources */,
+				3A087FBCD65EAE2E5D49925E /* DotGrid.swift in Sources */,
+				5BAC52AD18E1426C33706018 /* DotMatrixText.swift in Sources */,
+				08853C3B8852C9E9E78296C5 /* GlowButton.swift in Sources */,
+				57A1C70A9E48FD19DAF0AE10 /* GymSyncApp.swift in Sources */,
+				7F9948FD6D0E0FBD2C7231DE /* HomeView.swift in Sources */,
+				45071A905B5555FDC6335EC8 /* Machine.swift in Sources */,
+				A9F04BA8AC723BC7BD85AC62 /* ModeSelectionView.swift in Sources */,
+				C80A1D7FD095D04965DC518D /* PairingAnimationView.swift in Sources */,
+				EB2F2D63700BCEBAA072B76C /* ProfileView.swift in Sources */,
+				62C0331E24C83C3C8B57BDBA /* ProgressRing.swift in Sources */,
+				8FA8DAC4BD9092BE097F4503 /* QueueView.swift in Sources */,
+				73B67EB9AAAE944D074E1435 /* RestTimer.swift in Sources */,
+				3E5B5038E4CBE6C4914491CF /* ScreenHeader.swift in Sources */,
+				64ABA61EB265BD402922B09A /* Session.swift in Sources */,
+				C665696343F9D3096D814961 /* SessionSummaryView.swift in Sources */,
+				F44C110557C4930C9D500A9B /* ShareView.swift in Sources */,
+				4C0BD001C70D93C794D1DB65 /* SlavCard.swift in Sources */,
+				49959B820CB15649F32638BC /* SphereView.swift in Sources */,
+				30127A461C0AE7A9B4F5855D /* Theme.swift in Sources */,
+				F18D16F08F5BD21478EB33EE /* User.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		481837B1673F1868CF4569EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8DDCA45129FA1E4C31B3E313 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BC4E7D7F980CD8184A6A91A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gymsync.GymSync;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E668683DC249B074548F2E05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gymsync.GymSync;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E21C73CBAD01F73F98763AB2 /* Build configuration list for PBXNativeTarget "GymSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E668683DC249B074548F2E05 /* Debug */,
+				BC4E7D7F980CD8184A6A91A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FF3841A9167016DE07EFA785 /* Build configuration list for PBXProject "GymSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				481837B1673F1868CF4569EE /* Debug */,
+				8DDCA45129FA1E4C31B3E313 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 50154B9767A5C06CA4385D31 /* Project object */;
+}
